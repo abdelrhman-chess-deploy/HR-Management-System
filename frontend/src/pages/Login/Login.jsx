@@ -135,6 +135,25 @@ const Login = () => {
             </div>
           </form>
 
+          <div className="demo-accounts">
+            <p className="demo-title">Demo account</p>
+            <p className="demo-hint">Seeded demo data, free to use. Click to fill the form.</p>
+            <button
+              type="button"
+              className="demo-chip"
+              onClick={() => {
+                setEmail("hr@demo.local");
+                setPassword("demo1234");
+                setErrors({});
+                setMessage("");
+              }}
+            >
+              <span className="demo-role">HR admin</span>
+              <code>hr@demo.local</code>
+              <code>demo1234</code>
+            </button>
+          </div>
+
           <footer>© 2025 HR Management System</footer>
         </div>
       </div>

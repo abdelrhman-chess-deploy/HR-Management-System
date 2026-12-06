@@ -614,3 +614,47 @@ footer {
     font-size: 1.5rem;
   }
 }
+
+/* Demo accounts box */
+.demo-accounts {
+  margin: 18px 0 8px;
+  padding: 14px 16px;
+  border: 1px dashed #c7c9f5;
+  border-radius: 12px;
+  background: #f5f5ff;
+}
+.demo-accounts .demo-title {
+  margin: 0 0 2px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4b4bb7;
+}
+.demo-accounts .demo-hint {
+  margin: 0 0 10px;
+  font-size: 12px;
+  color: #5b5b6b;
+}
+.demo-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dcdef0;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+  font-size: 13px;
+}
+.demo-chip:hover { border-color: #9a9cf0; }
+.demo-chip .demo-role { font-weight: 600; color: #2f2f45; }
+.demo-chip code {
+  background: #1f2937;
+  color: #fff;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 12px;
+}

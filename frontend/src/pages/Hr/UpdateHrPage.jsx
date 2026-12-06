@@ -31,7 +31,7 @@ export default function UpdateHrPage() {
         });
         setHrId(res.data.id);
         if (res.data.profile_picture) {
-          setPreview(`http://localhost:8000/storage/${res.data.profile_picture}`);
+          setPreview(`https://hr-management-api.onrender.com/storage/${res.data.profile_picture}`);
         }
       })
       .catch((err) => {

@@ -136,7 +136,7 @@ export default function Sidebar() {
             <img
               src={
                 hr.profile_picture
-                  ? `http://localhost:8000/storage/${hr.profile_picture}`
+                  ? `https://hr-management-api.onrender.com/storage/${hr.profile_picture}`
                   : "https://via.placeholder.com/100"
               }
               alt="HR"
