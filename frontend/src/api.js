@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://hr-management-api.onrender.com/api",
+  baseURL: "https://hr-management-api-xsx4.onrender.com/api",
 });
 
 // Inject token before each request

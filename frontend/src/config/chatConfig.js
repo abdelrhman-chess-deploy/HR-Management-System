@@ -1,7 +1,7 @@
 // إعدادات الشات
 export const CHAT_CONFIG = {
     // الـ API
-    API_BASE_URL: "https://hr-management-api.onrender.com/api",
+    API_BASE_URL: "https://hr-management-api-xsx4.onrender.com/api",
 
     // حدود النظام
     MESSAGE_MIN_LENGTH: 2,

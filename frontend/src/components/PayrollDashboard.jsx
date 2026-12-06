@@ -4,7 +4,7 @@ import axios from "axios";
 import { Table, Button, Modal, Form, Spinner, Badge, Card, Alert } from "react-bootstrap";
 
 const api = axios.create({
-  baseURL: "https://hr-management-api.onrender.com/api",
+  baseURL: "https://hr-management-api-xsx4.onrender.com/api",
   headers: {
     Authorization: "Bearer 4|qalOZ2rUjKCoAHohBWv8YZrKBVZEr7fFUJTjHOP7ce23f788", // Replace with valid token
   },

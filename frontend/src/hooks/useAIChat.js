@@ -1,6 +1,6 @@
 import {useState, useCallback, useRef, useEffect} from "react";
 
-const useAIChat = (apiBaseURL = "https://hr-management-api.onrender.com/api") => {
+const useAIChat = (apiBaseURL = "https://hr-management-api-xsx4.onrender.com/api") => {
     const [messages, setMessages] = useState([
         {
             id: 1,

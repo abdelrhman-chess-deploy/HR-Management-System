@@ -110,12 +110,12 @@ export default function PayrollTable() {
           `${e.first_name} ${e.last_name}`.trim() === emp.employee_full_name.trim())
     );
     if (found && found.profile_picture)
-      return `https://hr-management-api.onrender.com/storage/${found.profile_picture}`;
+      return `https://hr-management-api-xsx4.onrender.com/storage/${found.profile_picture}`;
     // إذا موجود في بيانات الـ Payroll
     if (emp.profile_image_url) return emp.profile_image_url;
     if (emp.profile_picture_url) return emp.profile_picture_url;
     if (emp.profile_picture)
-      return `https://hr-management-api.onrender.com/storage/${emp.profile_picture}`;
+      return `https://hr-management-api-xsx4.onrender.com/storage/${emp.profile_picture}`;
     // صورة افتراضية باسم الموظف
     return `https://ui-avatars.com/api/?name=${encodeURIComponent(
       emp.employee_full_name || emp.full_name || emp.name || "User"
